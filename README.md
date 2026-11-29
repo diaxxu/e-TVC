@@ -2,7 +2,7 @@
 
 ## Overview
 This project is a custom electric TVC (Thrust Vector Control) rocket and vertical landing platform. 
-Instead of solid rocket motors or pyro charges, it uses a counter rotating brushless motor with a prop mounted on a dual-axis gimbal to vector thrust and balance itself in the air ( kinda like a SpaceX Falcon 9 landing, just electric and smaller ). I built this entire project solo from scratch from the airframe or gimbal or custom flight controller PCB and simulation so i can learn how real aerospace control systems and flight computers work.
+Instead of solid rocket motors or pyro charges, it uses a counter rotating brushless motor with a prop mounted on a dual-axis gimbal to vector thrust and balance itself in the air ( kinda like a SpaceX Falcon 9 landing). I built this entire project solo from scratch from the airframe or gimbal or custom flight controller PCB and simulation so i can learn Guidance navigation and control short for GNC 
 ![Alt text](PICS/craft.png)
 ## Rocket Features
 - Custom modular airframe with landing legs and internal avionics bays
