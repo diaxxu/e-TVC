@@ -1,0 +1,61 @@
+﻿Product / Item,Quantity,Price (in RMB),JLCPCB Price (USD),Links,Details
+Counter rotating motor,1,211,,https://e.tb.cn/h.joNlh99vDwKuqlJ?tk=PbCs66hNlAM,CRM2405 1500kv
+servo motor,2,55.3,,https://e.tb.cn/h.jpU3qpemZ6YCVDV?tk=iTa166hJdra,EMAX ES09MD
+flight controller,1,1800,,https://cart.jlcpcb.com/shopcart/cart,jlcpcb and pcba
+carbon fiber tube,4,12.15,,https://e.tb.cn/h.jpUeElAyLfpHYs6?tk=BMJW66hrB8R,7mm and 1.5m
+ESC,2,66,,https://e.tb.cn/h.joNKdckMII0tcMd?tk=gvZw66hIhOf,50amps 6s
+battery,1,61.22,,https://e.tb.cn/h.jNzN5QrAiyIbU2i?tk=61iQ66hsonB,6s 650mAh
+gps,1,54.23,,https://e.tb.cn/h.jNzn0dHPjwnOS9o?tk=gkvm66hHN7x,M10
+receiver,1,38.5,,https://e.tb.cn/h.jNzMoe9roEatqXQ?tk=ueZe66hGsIQ,ELRS 2.4GHz
+servo CHUTE,1,15.08,,https://e.tb.cn/h.joNrKP98sRTRZJn?tk=Sr4t66hG99U,MG995
+Propeller,1,2.25,,"https://e.tb.cn/h.jMXXIbIEqIPfp0Q?tk=XJs366huLAJ 
+
+",Counter rotax propeller
+buffer,1,60,,Taobao,"Wires, Connectors etc"
+BUZZER1 (2.7kHz),1,,0.0283,https://www.lcsc.com/product-detail/C94599.html,"MLT-8530, BUZ-SMD_4P-L8.5-W8.5-P8.50-BR, LCSC C94599"
+C1 (470uF),1,,0.0106,https://www.lcsc.com/product-detail/C106703.html,"ERS1VM471G16OT, CAP-TH_BD10.0-P5.00-D1.0-FD, LCSC C106703"
+"C2,C6 (10uF)",2,,0.0111,https://www.lcsc.com/product-detail/C6119889.html,"CGA0805X5R106K500MT, C0805, LCSC C6119889"
+"C3,C11,C12,C13,C14,C15,C16,C22,C23,C24,C27,C29,C32 (100nF)",13,,0.0011,https://www.lcsc.com/product-detail/C66501.html,"CL10B104KO8NNNC, C0603, LCSC C66501"
+"C4,C5,C25,C28 (10uF)",4,,0.0047,https://www.lcsc.com/product-detail/C18164635.html,"TCC0603X5R106K160CT, C0603, LCSC C18164635"
+"C7,C8 (2.2uF)",2,,0.0015,https://www.lcsc.com/product-detail/C23630.html,"CL10A225KO8NNNC, C0603, LCSC C23630"
+C9 (10nF),1,,0.001,https://www.lcsc.com/product-detail/C519406.html,"CC0603KRX7R7BB103, C0603, LCSC C519406"
+C10 (1uF),1,,0.0022,https://www.lcsc.com/product-detail/C380327.html,"TCC0603X7R105K160CT, C0603, LCSC C380327"
+C21 (4.7uF),1,,0.0131,https://www.lcsc.com/product-detail/C277499.html,"CC0805KKX7R7BB475, C0805, LCSC C277499"
+C26 (100nF),1,,0.0012,https://www.lcsc.com/product-detail/C1591.html,"CL10B104KB8NNNC, C0603, LCSC C1591"
+C30 (1uF),1,,0.0021,https://www.lcsc.com/product-detail/C90540.html,"0603B105K500NT, C0603, LCSC C90540"
+"C33,C34 (15pF)",2,,0.0005,https://www.lcsc.com/product-detail/C107037.html,"CC0603JRNPO9BN150, C0603, LCSC C107037"
+CARD1 (TF-02A),1,,0.0163,https://www.lcsc.com/product-detail/C2889261.html,"TF-02A, TF-SMD_TF-02, LCSC C2889261"
+CN1 (XT60U-M),1,,0.0581,https://www.lcsc.com/product-detail/C129184.html,"XT60U-M, CONN-TH_XT60U-M, LCSC C129184"
+"CN2,CN3,CN4 (SM04B-SRSS-TB(LF)(SN))",3,,0.0323,https://www.lcsc.com/product-detail/C160404.html,"SM04B-SRSS-TB(LF)(SN), CONN-SMD_4P-P1.00_SM04B-SRSS-TB-LF-SN, LCSC C160404"
+D3 (USBLC6-2SC6),1,,0.0072,https://www.lcsc.com/product-detail/C2687116.html,"USBLC6-2SC6, SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL, LCSC C2687116"
+D4 (1N4148W),1,,0.0012,https://www.lcsc.com/product-detail/C5345962.html,"1N4148W, SOD-123_L2.7-W1.6-LS3.7-FD, LCSC C5345962"
+H1 (servo 1),1,,0.0036,https://www.lcsc.com/product-detail/C52016391.html,"servo 1, HDR-TH_3P-P2.54-V-M-1, LCSC C52016391"
+H2 (servo 2),1,,0.0036,https://www.lcsc.com/product-detail/C52016391.html,"servo 2, HDR-TH_3P-P2.54-V-M-1, LCSC C52016391"
+H3 (servo 3),1,,0.0036,https://www.lcsc.com/product-detail/C52016391.html,"servo 3, HDR-TH_3P-P2.54-V-M-1, LCSC C52016391"
+H4 (servo 4),1,,0.0036,https://www.lcsc.com/product-detail/C52016391.html,"servo 4, HDR-TH_3P-P2.54-V-M-1, LCSC C52016391"
+H5 (servo 5),1,,0.0036,https://www.lcsc.com/product-detail/C52016391.html,"servo 5, HDR-TH_3P-P2.54-V-M-1, LCSC C52016391"
+H6 (esc 1),1,,0.0036,https://www.lcsc.com/product-detail/C52016391.html,"esc 1, HDR-TH_3P-P2.54-V-M-1, LCSC C52016391"
+H7 (esc 2),1,,0.0036,https://www.lcsc.com/product-detail/C52016391.html,"esc 2, HDR-TH_3P-P2.54-V-M-1, LCSC C52016391"
+H8 (swd),1,,0.0049,https://www.lcsc.com/product-detail/C52016392.html,"swd, HDR-TH_4P-HX-PH254-01-04-Z-L11.5, LCSC C52016392"
+L1 (5.6uH),1,,0.0142,https://www.lcsc.com/product-detail/C189798.html,"SMNR5030-5R6N, IND-SMD_L5.0-W5.0_SMNR5030, LCSC C189798"
+"L2,L3 (BLM18PG121SN1D)",2,,0.0023,https://www.lcsc.com/product-detail/C14709.html,"BLM18PG121SN1D, L0603, LCSC C14709"
+Q1 (MMBT3904),1,,0.0012,https://www.lcsc.com/product-detail/C54930233.html,"MMBT3904, SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR, LCSC C54930233"
+R1 (51.1kΩ),1,,0.0005,https://www.lcsc.com/product-detail/C364359.html,"RC0603FR-0751K1L, R0603, LCSC C364359"
+"R2,R3,R6,R7,R8,R11,R12,R13 (10kΩ)",8,,0.0002,https://www.lcsc.com/product-detail/C2906982.html,"FRC0603F1002TS, R0603, LCSC C2906982"
+"R4,R5 (5.1kΩ)",2,,0.0002,https://www.lcsc.com/product-detail/C2907044.html,"FRC0603F5101TS, R0603, LCSC C2907044"
+R10 (1kΩ),1,,0.0002,https://www.lcsc.com/product-detail/C2907113.html,"FRC0603J102 TS, R0603, LCSC C2907113"
+"SCREW?,SCREW?,SCREW?,SCREW? (Screw-Hole-M2)",4,,0.0015,,"Screw-Hole-M2, Screw-Hole-M2"
+SW1 (reset),1,,0.0076,https://www.lcsc.com/product-detail/C720477.html,"reset, SW-SMD_L3.9-W3.0-P4.45, LCSC C720477"
+SW2 (push but),1,,0.0076,https://www.lcsc.com/product-detail/C720477.html,"push but, SW-SMD_L3.9-W3.0-P4.45, LCSC C720477"
+U1 (AMS1117-3.3),1,,0.0082,https://www.lcsc.com/product-detail/C5250992.html,"AMS1117-3.3, SOT-223-3_L6.5-W3.5-P3.05-LS7.0, LCSC C5250992"
+U2 (MP2315GJ-Z-JSM),1,,0.0709,https://www.lcsc.com/product-detail/C49367820.html,"MP2315GJ-Z-JSM, TSOT-23-8_L2.9-W1.6-P0.65-LS2.8-BR, LCSC C49367820"
+"U3,U4 (MBR0520L)",2,,0.0028,https://www.lcsc.com/product-detail/C5563735.html,"MBR0520L, SOD-123_L2.7-W1.6-LS3.7-RD-1, LCSC C5563735"
+U5 (STM32H743VIT6),1,,1.5851,https://www.lcsc.com/product-detail/C114409.html,"STM32H743VIT6, LQFP-100_L14.0-W14.0-P0.50-LS16.0-BL, LCSC C114409"
+U6 (ICM-42688-P),1,,3.8465,https://www.lcsc.com/product-detail/C1850418.html,"ICM-42688-P, LGA-14_L3.0-W2.5-P0.50-TL, LCSC C1850418"
+U7 (DPS310),1,,1.0539,https://www.lcsc.com/product-detail/C130156.html,"DPS310, LGA-8_DPS310XTSA1, LCSC C130156"
+U8 (2.4GHz),1,,0.4618,https://www.lcsc.com/product-detail/C2934569.html,"ESP32-C3-MINI-1-H4, WIFIM-SMD_ESP32-C3-MINI-1, LCSC C2934569"
+U9 (GPS),1,,0.135,https://www.lcsc.com/product-detail/C160405.html,"GPS, CONN-SMD_SM06B-SRSS-TB-LF-SN, LCSC C160405"
+USB1 (TYPE-C16PIN),1,,0.0104,https://www.lcsc.com/product-detail/C393939.html,"TYPE-C16PIN, USB-C-SMD_TYPE-C16PIN, LCSC C393939"
+X1 (8MHz),1,,0.0205,https://www.lcsc.com/product-detail/C49158084.html,"Y32258MCBCX, CRYSTAL-SMD_4P-L3.2-W2.5-BL, LCSC C49158084"
+Total,,"2,533.48 RMB",,,
+Total (USD),,,380.15$,,
