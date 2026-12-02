@@ -1,17 +1,17 @@
 ﻿Product / Item,Quantity,Price (in RMB),JLCPCB Price (USD),Links,Details
 Counter rotating motor,1,211,,https://e.tb.cn/h.joNlh99vDwKuqlJ?tk=PbCs66hNlAM,CRM2405 1500kv
-servo motor,2,55.3,,https://e.tb.cn/h.jpU3qpemZ6YCVDV?tk=iTa166hJdra,EMAX ES09MD
-flight controller,1,1800,,https://cart.jlcpcb.com/shopcart/cart,jlcpcb and pcba
+Servo motor,2,55.3,,https://e.tb.cn/h.jpU3qpemZ6YCVDV?tk=iTa166hJdra,EMAX ES09MD
+Flight controller,1,1800,,https://cart.jlcpcb.com/shopcart/cart,jlcpcb and pcba
 carbon fiber tube,4,12.15,,https://e.tb.cn/h.jpUeElAyLfpHYs6?tk=BMJW66hrB8R,7mm and 1.5m
 ESC,2,66,,https://e.tb.cn/h.joNKdckMII0tcMd?tk=gvZw66hIhOf,50amps 6s
-battery,1,61.22,,https://e.tb.cn/h.jNzN5QrAiyIbU2i?tk=61iQ66hsonB,6s 650mAh
-gps,1,54.23,,https://e.tb.cn/h.jNzn0dHPjwnOS9o?tk=gkvm66hHN7x,M10
-receiver,1,38.5,,https://e.tb.cn/h.jNzMoe9roEatqXQ?tk=ueZe66hGsIQ,ELRS 2.4GHz
-servo CHUTE,1,15.08,,https://e.tb.cn/h.joNrKP98sRTRZJn?tk=Sr4t66hG99U,MG995
+Battery,1,61.22,,https://e.tb.cn/h.jNzN5QrAiyIbU2i?tk=61iQ66hsonB,6s 650mAh
+GPS,1,54.23,,https://e.tb.cn/h.jNzn0dHPjwnOS9o?tk=gkvm66hHN7x,M10
+Receiver,1,38.5,,https://e.tb.cn/h.jNzMoe9roEatqXQ?tk=ueZe66hGsIQ,ELRS 2.4GHz
+Servo CHUTE,1,15.08,,https://e.tb.cn/h.joNrKP98sRTRZJn?tk=Sr4t66hG99U,MG995
 Propeller,1,2.25,,"https://e.tb.cn/h.jMXXIbIEqIPfp0Q?tk=XJs366huLAJ 
 
 ",Counter rotax propeller
-buffer,1,60,,Taobao,"Wires, Connectors etc"
+Buffer,1,60,,Taobao,"Wires, Connectors etc"
 BUZZER1 (2.7kHz),1,,0.0283,https://www.lcsc.com/product-detail/C94599.html,"MLT-8530, BUZ-SMD_4P-L8.5-W8.5-P8.50-BR, LCSC C94599"
 C1 (470uF),1,,0.0106,https://www.lcsc.com/product-detail/C106703.html,"ERS1VM471G16OT, CAP-TH_BD10.0-P5.00-D1.0-FD, LCSC C106703"
 "C2,C6 (10uF)",2,,0.0111,https://www.lcsc.com/product-detail/C6119889.html,"CGA0805X5R106K500MT, C0805, LCSC C6119889"
